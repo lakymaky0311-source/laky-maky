@@ -1,0 +1,32 @@
+name: Dnevni cjenik
+
+on:
+  schedule:
+    # 03:30 UTC = 04:30 (zimi) / 05:30 (ljeti) po hrvatskom vremenu.
+    # Namjerno rano jer GitHub ponekad kasni s pokretanjem; rok je 8:00.
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cjenik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generiraj cjenik
+        run: node generiraj-cjenik.js
+
+      - name: Spremi promjene
+        run: |
+          git config user.name "cjenik-bot"
+          git config user.email "cjenik-bot@users.noreply.github.com"
+          git add cjenik
+          git commit -m "Dnevni cjenik $(date -u +%F)" || echo "Nema promjena"
+          git push

@@ -419,3 +419,11 @@ footer small{display:block;margin-top:10px}
 @media(max-width:540px){
   .footer-info{grid-template-columns:1fr;text-align:center;gap:24px}
 }
+
+/* ===== SIDRENA CIJENA ===== */
+.product-price{display:flex;flex-direction:column;gap:4px;min-width:0}
+.anchor-price{font-size:11px;line-height:1.4;color:var(--muted);letter-spacing:.2px}
+
+@media(max-width:540px){
+  .product-price{align-items:center}
+}

@@ -4,23 +4,336 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cjenik | Laky & Maky</title>
+<style>
+:root{--bg:#0b0b0a;--panel:#161614;--line:#2a2822;--gold:#d4a84b;--gold-light:#f0d58a;--text:#f3eee3;--muted:#a39d90}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:48px 20px 70px}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:700;margin:0}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(32px,5vw,52px);margin:12px 0 10px;color:var(--gold-light)}
+h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:24px;margin:44px 0 14px;color:var(--gold-light)}
+p{color:var(--muted);margin:6px 0}
+a{color:var(--gold-light)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 6px;font-size:14px;color:var(--muted)}
+.meta b{color:var(--text);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.btn{display:inline-block;padding:12px 20px;border:1px solid var(--gold);color:var(--gold-light);text-decoration:none;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700}
+.btn:hover{background:var(--gold);color:#111}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+th{text-align:left;color:var(--gold);font-size:11px;letter-spacing:1.6px;text-transform:uppercase;padding:14px 16px;border-bottom:1px solid var(--gold);white-space:nowrap}
+td{padding:13px 16px;border-bottom:1px solid var(--line);color:var(--text)}
+tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:rgba(212,168,75,.06)}
+.num{text-align:right;white-space:nowrap}
+.ok{color:#8fd19e}.no{color:#e08a7a}
+ul{padding-left:20px;color:var(--muted)}
+li{margin:3px 0;font-size:14px}
+.foot{margin-top:40px;font-size:13px}
+</style>
 </head>
-<body style="font-family:sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7">
-<h1>Cjenik proizvoda</h1>
-<p>Laky &amp; Maky, vl. Luka Mihalić. Cjenik se ažurira svaki dan do 8:00 sati. Zadnja objava: 2026-11-29 15:46.</p>
-<p>Sidrena cijena je cijena koja je vrijedila 10.9.2026.</p>
-<h2>Trenutni cjenik</h2>
-<ul>
-    <li><a href="latest.xml">latest.xml</a></li>
-    <li><a href="latest.csv">latest.csv</a></li>
-</ul>
-<h2>Arhiva (zadnjih 30 dana)</h2>
-<ul>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Laky &amp; Maky, vl. Luka Mihalić</p>
+  <h1>Cjenik proizvoda</h1>
+  <p>Cjenik se ažurira svaki dan do 8:00 sati.</p>
+  <div class="meta">
+    <span>Zadnja objava: <b>2026-11-29 15:50</b></span>
+    <span>Sidrena cijena na dan: <b>10.9.2026.</b></span>
+    <span>Broj proizvoda: <b>30</b></span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="latest.xml">Preuzmi XML</a>
+    <a class="btn" href="latest.csv">Preuzmi CSV</a>
+    <a class="btn" href="../index.html">Natrag na stranicu</a>
+  </div>
+
+  <h2>Trenutni cjenik</h2>
+  <div class="tablewrap"><table>
+      <thead><tr><th>Šifra</th><th>Proizvod</th><th>Marka</th><th>Jed.</th><th class="num">Cijena</th><th class="num">Sidrena cijena (10.9.2026.)</th><th>Dostupnost</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>LM-001</td>
+          <td>Božićni anđeli - 3D ukras za drvce</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-002</td>
+          <td>Božićni kolačići za drvce</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">5,00 €</td>
+          <td class="num">5,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-003</td>
+          <td>Božićni anđeo</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-004</td>
+          <td>Božićni anđeo</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-005</td>
+          <td>Božićni anđeo</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-006</td>
+          <td>Božićna spiralna kuglica</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-007</td>
+          <td>Božićna spiralna kuglica</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-008</td>
+          <td>Božićna spiralna kuglica</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-009</td>
+          <td>Kuglica s motivom jelena</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,50 €</td>
+          <td class="num">1,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-010</td>
+          <td>Držači salveta pribora za jelo</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">3,00 €</td>
+          <td class="num">3,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-011</td>
+          <td>Stitch kugla</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">2,00 €</td>
+          <td class="num">2,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-012</td>
+          <td>Mini pahuljice za drvce - prodaja po komadu</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">0,50 €</td>
+          <td class="num">0,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-013</td>
+          <td>Kuglica sa Djedom Božićnjakom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-014</td>
+          <td>Kuglica sa saonicama</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,50 €</td>
+          <td class="num">1,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-015</td>
+          <td>Personalizirane kuglice s imenima</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,50 €</td>
+          <td class="num">1,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-016</td>
+          <td>Božićna kuglica s mačkom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-017</td>
+          <td>Moderna kuglica za drvce</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-018</td>
+          <td>Božićni Ginger Bread</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">1,00 €</td>
+          <td class="num">1,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-019</td>
+          <td>Božićne kuglice s raznim motivima - prodaja po komadu</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">0,70 €</td>
+          <td class="num">0,70 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-020</td>
+          <td>Božićni jelen za bor</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">2,00 €</td>
+          <td class="num">2,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-021</td>
+          <td>Božićni borić s zvijezdom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">4,50 €</td>
+          <td class="num">4,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-022</td>
+          <td>Božićni borić s zvijezdom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">4,50 €</td>
+          <td class="num">4,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-023</td>
+          <td>Božićni borić s lučicom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">3,00 €</td>
+          <td class="num">3,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-024</td>
+          <td>Božićni borić</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">4,00 €</td>
+          <td class="num">4,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-025</td>
+          <td>Božićna zvijezda s led lučicom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">4,00 €</td>
+          <td class="num">4,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-026</td>
+          <td>Bor s motivima božićnog sela s led lučicom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">7,00 €</td>
+          <td class="num">7,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-027</td>
+          <td>Božićni mjesec s led lučicom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">6,00 €</td>
+          <td class="num">6,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-028</td>
+          <td>Božićni spiralni bor</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">4,00 €</td>
+          <td class="num">4,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-029</td>
+          <td>Božićni anđeo</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">3,50 €</td>
+          <td class="num">3,50 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+        <tr>
+          <td>LM-030</td>
+          <td>Božićni bor s visećom kuglicom</td>
+          <td>Laky &amp; Maky</td>
+          <td>kom</td>
+          <td class="num">3,00 €</td>
+          <td class="num">3,00 €</td>
+          <td class="ok">dostupno</td>
+        </tr>
+      </tbody>
+    </table></div>
+
+  <h2>Arhiva (zadnjih 30 dana)</h2>
+  <ul>
+    <li><a href="WEB_BANJSCINA344B_001_0003_20261129_1550.xml">WEB_BANJSCINA344B_001_0003_20261129_1550.xml</a></li>
+    <li><a href="WEB_BANJSCINA344B_001_0003_20261129_1550.csv">WEB_BANJSCINA344B_001_0003_20261129_1550.csv</a></li>
     <li><a href="WEB_BANJSCINA344B_001_0002_20261129_1546.xml">WEB_BANJSCINA344B_001_0002_20261129_1546.xml</a></li>
     <li><a href="WEB_BANJSCINA344B_001_0002_20261129_1546.csv">WEB_BANJSCINA344B_001_0002_20261129_1546.csv</a></li>
     <li><a href="WEB_BANJSCINA344B_001_0001_20261129_1536.xml">WEB_BANJSCINA344B_001_0001_20261129_1536.xml</a></li>
     <li><a href="WEB_BANJSCINA344B_001_0001_20261129_1536.csv">WEB_BANJSCINA344B_001_0001_20261129_1536.csv</a></li>
-</ul>
-<p><a href="../index.html">Natrag na stranicu</a></p>
+  </ul>
+</div>
 </body>
 </html>

@@ -129,6 +129,8 @@ function saveCart() {
    4. KARTICE PROIZVODA I KATALOG
    ========================================= */
 
+const ANCHOR_DATE = '10.9.2026.';
+
 function productCards(selectedProducts) {
     if (!selectedProducts.length) {
         return '<p>Nema proizvoda za odabrani filter.</p>';
@@ -147,7 +149,10 @@ function productCards(selectedProducts) {
                 <h3>${safe(product.name)}</h3>
                 <p>${safe(product.description)}</p>
                 <div class="product-bottom">
-                    <strong>${money(product.price)}</strong>
+                    <div class="product-price">
+                        <strong>${money(product.price)}</strong>
+                        <span class="anchor-price">Cijena na dan ${ANCHOR_DATE}: ${money(product.anchorPrice ?? product.price)}</span>
+                    </div>
                     <button type="button" data-add="${safe(product.id)}">+ U košaricu</button>
                 </div>
             </div>
@@ -344,6 +349,7 @@ function renderCart() {
                     <strong>${safe(item.name)}</strong>
                     <br><span class="cart-color">Boja: ${safe(item.color || 'Nije odabrana')}</span>
                     <br><span>${money(item.price)} × ${item.qty}</span>
+                    <br><span class="anchor-price">Cijena na dan ${ANCHOR_DATE}: ${money(item.anchorPrice ?? item.price)}</span>
                     <br><strong class="cart-item-subtotal">${money(item.price * item.qty)}</strong>
                 </div>
                 <div class="cart-quantity">

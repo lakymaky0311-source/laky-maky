@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="cjenik.xsl"?>
+<cjenik>
+  <objekt>
+    <oblik>WEB</oblik>
+    <adresa>BANJSCINA344B</adresa>
+    <oznaka>001</oznaka>
+  </objekt>
+  <vrijeme_objave>2026-12-01T22:43</vrijeme_objave>
+  <referentni_datum_sidrene_cijene>10.9.2026.</referentni_datum_sidrene_cijene>
+  <proizvodi>
+    <proizvod>
+      <naziv>Božićni anđeli - 3D ukras za drvce</naziv>
+      <sifra>LM-001</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni kolačići za drvce</naziv>
+      <sifra>LM-002</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>5.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>5.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>5.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni anđeo</naziv>
+      <sifra>LM-003</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni anđeo</naziv>
+      <sifra>LM-004</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni anđeo</naziv>
+      <sifra>LM-005</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićna spiralna kuglica</naziv>
+      <sifra>LM-006</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićna spiralna kuglica</naziv>
+      <sifra>LM-007</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićna spiralna kuglica</naziv>
+      <sifra>LM-008</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Kuglica s motivom jelena</naziv>
+      <sifra>LM-009</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Držači salveta pribora za jelo</naziv>
+      <sifra>LM-010</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>3.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>3.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>3.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Stitch kugla</naziv>
+      <sifra>LM-011</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>2.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>2.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>2.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Mini pahuljice za drvce - prodaja po komadu</naziv>
+      <sifra>LM-012</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>0.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>0.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>0.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Kuglica sa Djedom Božićnjakom</naziv>
+      <sifra>LM-013</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Kuglica sa saonicama</naziv>
+      <sifra>LM-014</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Personalizirane kuglice s imenima</naziv>
+      <sifra>LM-015</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićna kuglica s mačkom</naziv>
+      <sifra>LM-016</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Moderna kuglica za drvce</naziv>
+      <sifra>LM-017</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni Ginger Bread</naziv>
+      <sifra>LM-018</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>1.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>1.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>1.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićne kuglice s raznim motivima - prodaja po komadu</naziv>
+      <sifra>LM-019</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>0.70</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>0.70</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>0.70</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni jelen za bor</naziv>
+      <sifra>LM-020</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>2.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>2.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>2.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni borić s zvijezdom</naziv>
+      <sifra>LM-021</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>4.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>4.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>4.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni borić s zvijezdom</naziv>
+      <sifra>LM-022</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>4.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>4.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>4.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni borić s lučicom</naziv>
+      <sifra>LM-023</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>3.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>3.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>3.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni borić</naziv>
+      <sifra>LM-024</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>4.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>4.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>4.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićna zvijezda s led lučicom</naziv>
+      <sifra>LM-025</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>4.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>4.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>4.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Bor s motivima božićnog sela s led lučicom</naziv>
+      <sifra>LM-026</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>7.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>7.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>7.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni mjesec s led lučicom</naziv>
+      <sifra>LM-027</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>6.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>6.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>6.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni spiralni bor</naziv>
+      <sifra>LM-028</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>4.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>4.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>4.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni anđeo</naziv>
+      <sifra>LM-029</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>3.50</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>3.50</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>3.50</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+    <proizvod>
+      <naziv>Božićni bor s visećom kuglicom</naziv>
+      <sifra>LM-030</sifra>
+      <marka>Laky &amp; Maky</marka>
+      <jedinica_mjere>kom</jedinica_mjere>
+      <cijena_za_jedinicu_mjere>3.00</cijena_za_jedinicu_mjere>
+      <maloprodajna_cijena>3.00</maloprodajna_cijena>
+      <posebni_oblik_prodaje>ne</posebni_oblik_prodaje>
+      <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+      <sidrena_cijena>3.00</sidrena_cijena>
+      <barkod></barkod>
+      <dostupnost>dostupno</dostupnost>
+    </proizvod>
+  </proizvodi>
+</cjenik>

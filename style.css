@@ -427,3 +427,38 @@ footer small{display:block;margin-top:10px}
 @media(max-width:540px){
   .product-price{align-items:center}
 }
+
+/* ===== BOŽIĆNA ANIMACIJA ===== */
+.xmas-lights{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-around;padding:0 4%;pointer-events:none;z-index:2}
+.xmas-lights::before{content:"";position:absolute;left:0;right:0;top:4px;border-top:1px solid rgba(255,255,255,.16)}
+.xmas-lights span{position:relative;width:11px;height:15px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:twinkle 1.8s ease-in-out infinite}
+.xmas-lights span::before{content:"";position:absolute;left:3px;top:-4px;width:5px;height:5px;background:#3a3a36;border-radius:1px}
+.xmas-lights span:nth-child(even){margin-top:10px}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:snowfall linear infinite}
+@keyframes snowfall{
+  0%{transform:translate(0,-10px)}
+  50%{transform:translate(18px,230px)}
+  100%{transform:translate(-8px,470px)}
+}
+
+.xmas-greeting{position:relative;z-index:2;text-align:center;margin-top:26px;padding:0 16px;animation:greetIn 1.2s ease both}
+.xg-main{display:block;font:italic 500 clamp(30px,3.6vw,46px)/1.15 'Playfair Display',serif;background:linear-gradient(100deg,#a37c2c 0%,#f0d58a 25%,#fff4cf 50%,#f0d58a 75%,#a37c2c 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shimmer 4s linear infinite}
+.xg-sub{display:block;margin-top:10px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);font-weight:600;animation:glow 2.6s ease-in-out infinite}
+@keyframes shimmer{to{background-position:-250% 0}}
+@keyframes glow{0%,100%{text-shadow:0 0 0 rgba(240,213,138,0)}50%{text-shadow:0 0 14px rgba(240,213,138,.6)}}
+@keyframes greetIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero-art p{margin-top:30px}
+
+@media(max-width:850px){
+  .hero-art{padding-top:46px}
+}
+@media(max-width:540px){
+  .xmas-lights span{width:9px;height:12px}
+  .xg-sub{font-size:10px;letter-spacing:2px}
+}
+@media(prefers-reduced-motion:reduce){
+  .xmas-lights span,.snow i,.xg-main,.xg-sub,.xmas-greeting{animation:none}
+}

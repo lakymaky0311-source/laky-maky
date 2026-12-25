@@ -810,6 +810,35 @@ function initSlider() {
 }
 
 /* =========================================
+   9c. BOŽIĆNA ANIMACIJA NA POČETNOJ
+   ========================================= */
+
+function initXmas() {
+    const greeting = $('#xmasGreeting');
+    const snow = $('#snow');
+    const lights = $('#xmasLights');
+    if (!greeting || !snow || !lights) return;
+
+    // Animacija se prikazuje do 10. siječnja 2027., poslije se sama ukloni
+    if (new Date() > new Date('2027-01-10T23:59:59')) {
+        [greeting, snow, lights].forEach((element) => element.remove());
+        return;
+    }
+
+    const colors = ['#e53935', '#fdd835', '#43a047', '#29b6f6', '#f48fb1'];
+    lights.innerHTML = Array.from({ length: 16 }, (_, i) =>
+        `<span style="--c:${colors[i % colors.length]};animation-delay:${(i % 5) * 0.35}s"></span>`
+    ).join('');
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    snow.innerHTML = Array.from({ length: 40 }, () => {
+        const size = 2 + Math.random() * 4;
+        return `<i style="left:${Math.random() * 100}%;width:${size}px;height:${size}px;opacity:${0.4 + Math.random() * 0.6};animation-duration:${6 + Math.random() * 8}s;animation-delay:-${Math.random() * 12}s"></i>`;
+    }).join('');
+}
+
+/* =========================================
    10. POKRETANJE APLIKACIJE
    ========================================= */
 

@@ -848,3 +848,4 @@ renderCart();
 initGallery(); 
 syncDelivery();
 initSlider();
+initXmas(); 
